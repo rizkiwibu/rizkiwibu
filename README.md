@@ -58,10 +58,12 @@
   <img src="https://raw.githubusercontent.com/rizkiwibu/rizkiwibu/output/github-contribution-grid-snake-dark.svg" alt="snake contribution graph" />
 </p>
 
-## 🎧 Spotify
+## 🎧 YouTube Music
 
 <p align="center">
-  <img src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31uwhrh63x2w5lejpflpwloj7dlu&theme=tokyonight&unique=1&duration=1&album=1&footer=wave" alt="Spotify recently played" />
+  <a href="https://www.last.fm/user/ikykunn">
+    <img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=ikykunn&theme=tokyonight&count=5" alt="Lagu terakhir diputar" />
+  </a>
 </p>
 
 ---
